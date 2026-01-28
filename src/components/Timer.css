@@ -1,0 +1,36 @@
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer.low {
+  color: #e74c3c;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.timer.unlimited {
+  color: #667eea;
+}
+
+.timer-icon {
+  font-size: 1.75rem;
+}
+
+.timer-label {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}

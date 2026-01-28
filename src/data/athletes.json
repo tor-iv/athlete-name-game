@@ -1,0 +1,907 @@
+{
+  "athletes": [
+    {
+      "id": "lebron-james-1984",
+      "name": "LeBron James",
+      "searchTerms": ["lebron james", "lebron", "king james", "lbj"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "michael-jordan-1963",
+      "name": "Michael Jordan",
+      "searchTerms": ["michael jordan", "jordan", "mj", "air jordan", "mike jordan"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "kobe-bryant-1978",
+      "name": "Kobe Bryant",
+      "searchTerms": ["kobe bryant", "kobe", "black mamba", "mamba"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "stephen-curry-1988",
+      "name": "Stephen Curry",
+      "searchTerms": ["stephen curry", "steph curry", "curry", "chef curry", "steph"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "shaquille-oneal-1972",
+      "name": "Shaquille O'Neal",
+      "searchTerms": ["shaquille oneal", "shaquille o'neal", "shaq", "diesel", "shaquille"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "kevin-durant-1988",
+      "name": "Kevin Durant",
+      "searchTerms": ["kevin durant", "durant", "kd", "slim reaper"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "tim-duncan-1976",
+      "name": "Tim Duncan",
+      "searchTerms": ["tim duncan", "duncan", "the big fundamental"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "magic-johnson-1959",
+      "name": "Magic Johnson",
+      "searchTerms": ["magic johnson", "magic", "earvin johnson"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "larry-bird-1956",
+      "name": "Larry Bird",
+      "searchTerms": ["larry bird", "bird", "larry legend"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "kareem-abdul-jabbar-1947",
+      "name": "Kareem Abdul-Jabbar",
+      "searchTerms": ["kareem abdul-jabbar", "kareem abdul jabbar", "kareem", "lew alcindor"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "giannis-antetokounmpo-1994",
+      "name": "Giannis Antetokounmpo",
+      "searchTerms": ["giannis antetokounmpo", "giannis", "greek freak", "antetokounmpo"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "luka-doncic-1999",
+      "name": "Luka Dončić",
+      "searchTerms": ["luka doncic", "luka", "doncic", "luka dončić"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "tom-brady-1977",
+      "name": "Tom Brady",
+      "searchTerms": ["tom brady", "brady", "tb12", "the goat"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "patrick-mahomes-1995",
+      "name": "Patrick Mahomes",
+      "searchTerms": ["patrick mahomes", "mahomes", "pat mahomes"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "aaron-rodgers-1983",
+      "name": "Aaron Rodgers",
+      "searchTerms": ["aaron rodgers", "rodgers", "a-rod", "arod"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "peyton-manning-1976",
+      "name": "Peyton Manning",
+      "searchTerms": ["peyton manning", "manning", "the sheriff"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "jerry-rice-1962",
+      "name": "Jerry Rice",
+      "searchTerms": ["jerry rice", "rice"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "joe-montana-1956",
+      "name": "Joe Montana",
+      "searchTerms": ["joe montana", "montana", "joe cool"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "barry-sanders-1968",
+      "name": "Barry Sanders",
+      "searchTerms": ["barry sanders", "sanders"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "walter-payton-1954",
+      "name": "Walter Payton",
+      "searchTerms": ["walter payton", "payton", "sweetness"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "emmitt-smith-1969",
+      "name": "Emmitt Smith",
+      "searchTerms": ["emmitt smith", "emmitt"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "travis-kelce-1989",
+      "name": "Travis Kelce",
+      "searchTerms": ["travis kelce", "kelce"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "mike-trout-1991",
+      "name": "Mike Trout",
+      "searchTerms": ["mike trout", "trout", "millville meteor"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "babe-ruth-1895",
+      "name": "Babe Ruth",
+      "searchTerms": ["babe ruth", "ruth", "the bambino", "sultan of swat"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "derek-jeter-1974",
+      "name": "Derek Jeter",
+      "searchTerms": ["derek jeter", "jeter", "the captain"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "jackie-robinson-1919",
+      "name": "Jackie Robinson",
+      "searchTerms": ["jackie robinson", "robinson"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "alex-rodriguez-1975",
+      "name": "Alex Rodriguez",
+      "searchTerms": ["alex rodriguez", "rodriguez", "a-rod", "arod"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "shohei-ohtani-1994",
+      "name": "Shohei Ohtani",
+      "searchTerms": ["shohei ohtani", "ohtani", "shotime"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "hank-aaron-1934",
+      "name": "Hank Aaron",
+      "searchTerms": ["hank aaron", "aaron", "hammerin hank", "hammer"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "willie-mays-1931",
+      "name": "Willie Mays",
+      "searchTerms": ["willie mays", "mays", "say hey kid"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "ken-griffey-jr-1969",
+      "name": "Ken Griffey Jr.",
+      "searchTerms": ["ken griffey jr", "griffey", "junior", "the kid"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "wayne-gretzky-1961",
+      "name": "Wayne Gretzky",
+      "searchTerms": ["wayne gretzky", "gretzky", "the great one"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "sidney-crosby-1987",
+      "name": "Sidney Crosby",
+      "searchTerms": ["sidney crosby", "crosby", "sid the kid", "sid"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "connor-mcdavid-1997",
+      "name": "Connor McDavid",
+      "searchTerms": ["connor mcdavid", "mcdavid"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "alex-ovechkin-1985",
+      "name": "Alex Ovechkin",
+      "searchTerms": ["alex ovechkin", "ovechkin", "ovi", "the great 8"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "mario-lemieux-1965",
+      "name": "Mario Lemieux",
+      "searchTerms": ["mario lemieux", "lemieux", "super mario", "le magnifique"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "bobby-orr-1948",
+      "name": "Bobby Orr",
+      "searchTerms": ["bobby orr", "orr"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "lionel-messi-1987",
+      "name": "Lionel Messi",
+      "searchTerms": ["lionel messi", "messi", "leo messi", "la pulga"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "cristiano-ronaldo-1985",
+      "name": "Cristiano Ronaldo",
+      "searchTerms": ["cristiano ronaldo", "ronaldo", "cr7", "cristiano"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "neymar-1992",
+      "name": "Neymar Jr.",
+      "searchTerms": ["neymar", "neymar jr", "ney"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "kylian-mbappe-1998",
+      "name": "Kylian Mbappé",
+      "searchTerms": ["kylian mbappe", "mbappe", "kylian mbappé", "mbappé"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "erling-haaland-2000",
+      "name": "Erling Haaland",
+      "searchTerms": ["erling haaland", "haaland"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "pele-1940",
+      "name": "Pelé",
+      "searchTerms": ["pele", "pelé", "edson arantes"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "diego-maradona-1960",
+      "name": "Diego Maradona",
+      "searchTerms": ["diego maradona", "maradona"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "zinedine-zidane-1972",
+      "name": "Zinedine Zidane",
+      "searchTerms": ["zinedine zidane", "zidane", "zizou"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "david-beckham-1975",
+      "name": "David Beckham",
+      "searchTerms": ["david beckham", "beckham", "becks"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "thierry-henry-1977",
+      "name": "Thierry Henry",
+      "searchTerms": ["thierry henry", "henry"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "roger-federer-1981",
+      "name": "Roger Federer",
+      "searchTerms": ["roger federer", "federer", "fed"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "rafael-nadal-1986",
+      "name": "Rafael Nadal",
+      "searchTerms": ["rafael nadal", "nadal", "rafa"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "novak-djokovic-1987",
+      "name": "Novak Djokovic",
+      "searchTerms": ["novak djokovic", "djokovic", "nole", "djoker"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "serena-williams-1981",
+      "name": "Serena Williams",
+      "searchTerms": ["serena williams", "serena"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "venus-williams-1980",
+      "name": "Venus Williams",
+      "searchTerms": ["venus williams", "venus"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "tiger-woods-1975",
+      "name": "Tiger Woods",
+      "searchTerms": ["tiger woods", "tiger", "eldrick woods"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "jack-nicklaus-1940",
+      "name": "Jack Nicklaus",
+      "searchTerms": ["jack nicklaus", "nicklaus", "golden bear"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "arnold-palmer-1929",
+      "name": "Arnold Palmer",
+      "searchTerms": ["arnold palmer", "palmer", "the king"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "rory-mcilroy-1989",
+      "name": "Rory McIlroy",
+      "searchTerms": ["rory mcilroy", "mcilroy", "rory"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "usain-bolt-1986",
+      "name": "Usain Bolt",
+      "searchTerms": ["usain bolt", "bolt", "lightning bolt"],
+      "sport": "track",
+      "league": "Olympics"
+    },
+    {
+      "id": "michael-phelps-1985",
+      "name": "Michael Phelps",
+      "searchTerms": ["michael phelps", "phelps"],
+      "sport": "swimming",
+      "league": "Olympics"
+    },
+    {
+      "id": "simone-biles-1997",
+      "name": "Simone Biles",
+      "searchTerms": ["simone biles", "biles"],
+      "sport": "gymnastics",
+      "league": "Olympics"
+    },
+    {
+      "id": "muhammad-ali-1942",
+      "name": "Muhammad Ali",
+      "searchTerms": ["muhammad ali", "ali", "cassius clay", "the greatest"],
+      "sport": "boxing",
+      "league": "Boxing"
+    },
+    {
+      "id": "mike-tyson-1966",
+      "name": "Mike Tyson",
+      "searchTerms": ["mike tyson", "tyson", "iron mike"],
+      "sport": "boxing",
+      "league": "Boxing"
+    },
+    {
+      "id": "floyd-mayweather-1977",
+      "name": "Floyd Mayweather Jr.",
+      "searchTerms": ["floyd mayweather", "mayweather", "money mayweather", "floyd"],
+      "sport": "boxing",
+      "league": "Boxing"
+    },
+    {
+      "id": "manny-pacquiao-1978",
+      "name": "Manny Pacquiao",
+      "searchTerms": ["manny pacquiao", "pacquiao", "pacman"],
+      "sport": "boxing",
+      "league": "Boxing"
+    },
+    {
+      "id": "conor-mcgregor-1988",
+      "name": "Conor McGregor",
+      "searchTerms": ["conor mcgregor", "mcgregor", "notorious"],
+      "sport": "mma",
+      "league": "MMA"
+    },
+    {
+      "id": "khabib-nurmagomedov-1988",
+      "name": "Khabib Nurmagomedov",
+      "searchTerms": ["khabib nurmagomedov", "khabib", "the eagle"],
+      "sport": "mma",
+      "league": "MMA"
+    },
+    {
+      "id": "jon-jones-1987",
+      "name": "Jon Jones",
+      "searchTerms": ["jon jones", "bones", "bones jones"],
+      "sport": "mma",
+      "league": "MMA"
+    },
+    {
+      "id": "allen-iverson-1975",
+      "name": "Allen Iverson",
+      "searchTerms": ["allen iverson", "iverson", "ai", "the answer"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "dwyane-wade-1982",
+      "name": "Dwyane Wade",
+      "searchTerms": ["dwyane wade", "wade", "d-wade", "flash"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "chris-paul-1985",
+      "name": "Chris Paul",
+      "searchTerms": ["chris paul", "cp3"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "russell-westbrook-1988",
+      "name": "Russell Westbrook",
+      "searchTerms": ["russell westbrook", "westbrook", "russ", "brodie"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "james-harden-1989",
+      "name": "James Harden",
+      "searchTerms": ["james harden", "harden", "the beard"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "kawhi-leonard-1991",
+      "name": "Kawhi Leonard",
+      "searchTerms": ["kawhi leonard", "kawhi", "the claw", "fun guy"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "anthony-davis-1993",
+      "name": "Anthony Davis",
+      "searchTerms": ["anthony davis", "ad", "the brow"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "joel-embiid-1994",
+      "name": "Joel Embiid",
+      "searchTerms": ["joel embiid", "embiid", "the process"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "nikola-jokic-1995",
+      "name": "Nikola Jokić",
+      "searchTerms": ["nikola jokic", "jokic", "joker", "nikola jokić"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "jayson-tatum-1998",
+      "name": "Jayson Tatum",
+      "searchTerms": ["jayson tatum", "tatum"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "ja-morant-1999",
+      "name": "Ja Morant",
+      "searchTerms": ["ja morant", "ja", "morant"],
+      "sport": "basketball",
+      "league": "NBA"
+    },
+    {
+      "id": "drew-brees-1979",
+      "name": "Drew Brees",
+      "searchTerms": ["drew brees", "brees"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "brett-favre-1969",
+      "name": "Brett Favre",
+      "searchTerms": ["brett favre", "favre"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "dan-marino-1961",
+      "name": "Dan Marino",
+      "searchTerms": ["dan marino", "marino"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "jim-brown-1936",
+      "name": "Jim Brown",
+      "searchTerms": ["jim brown"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "lawrence-taylor-1959",
+      "name": "Lawrence Taylor",
+      "searchTerms": ["lawrence taylor", "lt"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "reggie-white-1961",
+      "name": "Reggie White",
+      "searchTerms": ["reggie white", "minister of defense"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "deion-sanders-1967",
+      "name": "Deion Sanders",
+      "searchTerms": ["deion sanders", "deion", "prime time", "neon deion"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "randy-moss-1977",
+      "name": "Randy Moss",
+      "searchTerms": ["randy moss", "moss"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "terrell-owens-1973",
+      "name": "Terrell Owens",
+      "searchTerms": ["terrell owens", "to"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "rob-gronkowski-1989",
+      "name": "Rob Gronkowski",
+      "searchTerms": ["rob gronkowski", "gronk", "gronkowski"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "jj-watt-1989",
+      "name": "J.J. Watt",
+      "searchTerms": ["jj watt", "j.j. watt", "watt"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "aaron-donald-1991",
+      "name": "Aaron Donald",
+      "searchTerms": ["aaron donald", "donald"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "saquon-barkley-1997",
+      "name": "Saquon Barkley",
+      "searchTerms": ["saquon barkley", "saquon", "barkley"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "lamar-jackson-1997",
+      "name": "Lamar Jackson",
+      "searchTerms": ["lamar jackson", "lamar"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "josh-allen-1996",
+      "name": "Josh Allen",
+      "searchTerms": ["josh allen"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "joe-burrow-1996",
+      "name": "Joe Burrow",
+      "searchTerms": ["joe burrow", "burrow", "joey b", "joe brrr"],
+      "sport": "football",
+      "league": "NFL"
+    },
+    {
+      "id": "albert-pujols-1980",
+      "name": "Albert Pujols",
+      "searchTerms": ["albert pujols", "pujols", "the machine"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "mariano-rivera-1969",
+      "name": "Mariano Rivera",
+      "searchTerms": ["mariano rivera", "rivera", "mo", "sandman"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "pedro-martinez-1971",
+      "name": "Pedro Martinez",
+      "searchTerms": ["pedro martinez", "pedro"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "randy-johnson-1963",
+      "name": "Randy Johnson",
+      "searchTerms": ["randy johnson", "the big unit"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "greg-maddux-1966",
+      "name": "Greg Maddux",
+      "searchTerms": ["greg maddux", "maddux", "mad dog"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "mookie-betts-1992",
+      "name": "Mookie Betts",
+      "searchTerms": ["mookie betts", "mookie", "betts"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "freddie-freeman-1989",
+      "name": "Freddie Freeman",
+      "searchTerms": ["freddie freeman", "freeman", "freddie"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "juan-soto-1998",
+      "name": "Juan Soto",
+      "searchTerms": ["juan soto", "soto"],
+      "sport": "baseball",
+      "league": "MLB"
+    },
+    {
+      "id": "mark-messier-1961",
+      "name": "Mark Messier",
+      "searchTerms": ["mark messier", "messier", "the moose"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "gordie-howe-1928",
+      "name": "Gordie Howe",
+      "searchTerms": ["gordie howe", "howe", "mr hockey"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "patrick-roy-1965",
+      "name": "Patrick Roy",
+      "searchTerms": ["patrick roy", "roy", "saint patrick"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "martin-brodeur-1972",
+      "name": "Martin Brodeur",
+      "searchTerms": ["martin brodeur", "brodeur", "marty"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "jaromir-jagr-1972",
+      "name": "Jaromir Jagr",
+      "searchTerms": ["jaromir jagr", "jagr"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "nathan-mackinnon-1995",
+      "name": "Nathan MacKinnon",
+      "searchTerms": ["nathan mackinnon", "mackinnon", "nate"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "auston-matthews-1997",
+      "name": "Auston Matthews",
+      "searchTerms": ["auston matthews", "matthews", "papi"],
+      "sport": "hockey",
+      "league": "NHL"
+    },
+    {
+      "id": "robert-lewandowski-1988",
+      "name": "Robert Lewandowski",
+      "searchTerms": ["robert lewandowski", "lewandowski", "lewy"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "karim-benzema-1987",
+      "name": "Karim Benzema",
+      "searchTerms": ["karim benzema", "benzema"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "kevin-de-bruyne-1991",
+      "name": "Kevin De Bruyne",
+      "searchTerms": ["kevin de bruyne", "de bruyne", "kdb"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "mohamed-salah-1992",
+      "name": "Mohamed Salah",
+      "searchTerms": ["mohamed salah", "salah", "mo salah", "egyptian king"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "virgil-van-dijk-1991",
+      "name": "Virgil van Dijk",
+      "searchTerms": ["virgil van dijk", "van dijk", "vvd"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "ronaldinho-1980",
+      "name": "Ronaldinho",
+      "searchTerms": ["ronaldinho", "ronaldinho gaucho", "dinho"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "ronaldo-nazario-1976",
+      "name": "Ronaldo Nazário",
+      "searchTerms": ["ronaldo nazario", "r9", "ronaldo nazário", "el fenomeno", "fat ronaldo", "brazilian ronaldo"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "andres-iniesta-1984",
+      "name": "Andrés Iniesta",
+      "searchTerms": ["andres iniesta", "iniesta", "andrés iniesta"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "xavi-hernandez-1980",
+      "name": "Xavi Hernández",
+      "searchTerms": ["xavi", "xavi hernandez", "xavi hernández"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "carles-puyol-1978",
+      "name": "Carles Puyol",
+      "searchTerms": ["carles puyol", "puyol"],
+      "sport": "soccer",
+      "league": "Soccer"
+    },
+    {
+      "id": "naomi-osaka-1997",
+      "name": "Naomi Osaka",
+      "searchTerms": ["naomi osaka", "osaka"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "carlos-alcaraz-2003",
+      "name": "Carlos Alcaraz",
+      "searchTerms": ["carlos alcaraz", "alcaraz", "carlitos"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "jannik-sinner-2001",
+      "name": "Jannik Sinner",
+      "searchTerms": ["jannik sinner", "sinner"],
+      "sport": "tennis",
+      "league": "Tennis"
+    },
+    {
+      "id": "phil-mickelson-1970",
+      "name": "Phil Mickelson",
+      "searchTerms": ["phil mickelson", "mickelson", "lefty"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "brooks-koepka-1990",
+      "name": "Brooks Koepka",
+      "searchTerms": ["brooks koepka", "koepka"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "scottie-scheffler-1996",
+      "name": "Scottie Scheffler",
+      "searchTerms": ["scottie scheffler", "scheffler"],
+      "sport": "golf",
+      "league": "Golf"
+    },
+    {
+      "id": "carl-lewis-1961",
+      "name": "Carl Lewis",
+      "searchTerms": ["carl lewis", "lewis"],
+      "sport": "track",
+      "league": "Olympics"
+    },
+    {
+      "id": "jesse-owens-1913",
+      "name": "Jesse Owens",
+      "searchTerms": ["jesse owens", "owens"],
+      "sport": "track",
+      "league": "Olympics"
+    },
+    {
+      "id": "shaun-white-1986",
+      "name": "Shaun White",
+      "searchTerms": ["shaun white", "flying tomato"],
+      "sport": "snowboarding",
+      "league": "Olympics"
+    },
+    {
+      "id": "lindsey-vonn-1984",
+      "name": "Lindsey Vonn",
+      "searchTerms": ["lindsey vonn", "vonn"],
+      "sport": "skiing",
+      "league": "Olympics"
+    },
+    {
+      "id": "katie-ledecky-1997",
+      "name": "Katie Ledecky",
+      "searchTerms": ["katie ledecky", "ledecky"],
+      "sport": "swimming",
+      "league": "Olympics"
+    }
+  ]
+}

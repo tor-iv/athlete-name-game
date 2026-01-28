@@ -1,0 +1,40 @@
+.validation-feedback {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  animation: fade-in 0.15s ease;
+}
+
+.feedback-placeholder {
+  height: 2.25rem;
+  margin-top: 0.75rem;
+}
+
+.validation-feedback.valid {
+  background: rgba(39, 174, 96, 0.1);
+  color: #27ae60;
+}
+
+.validation-feedback.invalid {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+}
+
+.validation-feedback.duplicate {
+  background: rgba(243, 156, 18, 0.1);
+  color: #f39c12;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
